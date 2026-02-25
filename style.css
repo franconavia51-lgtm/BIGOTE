@@ -1,0 +1,77 @@
+body{
+    background: skyblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+.cara{
+    position:relative;
+    width:700px;
+    height:500px;
+}
+.ojo{
+    left: 55%;
+    width:80px;
+    height:80px;
+    background:black;
+    border-radius:50%;
+    position:absolute;
+    top:50px;
+}
+
+.ojo-izq{ left:190px; }
+.ojo-der{ right:190px; }
+
+.ojo-der{ right:190px; }
+.mustache{
+    position:absolute;
+    left:15%;
+    transform:translateX(-50%);
+    top:80px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    color: black;
+    box-shadow: 
+    150px 240px 0 0 currentColor,
+    300px 240px 0 0 currentColor;
+}
+.mustache::before{
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 0 100%;
+    transform: rotate(-40deg);
+    transform-origin: right 210px;
+}
+.mustache::after{
+    content: "";
+    position: absolute;
+    left: 390px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 100% 0;
+    transform: rotate(40deg);
+    transform-origin: left 210px;
+}
+.nariz{
+    position:absolute;
+    top:185px;
+    left:47%;
+    transform:translateX(-50%);
+    
+    width:0;
+    height:0;
+
+    border-left:40px solid transparent;
+    border-right:40px solid transparent;
+    border-top:70px solid black; 
+}
